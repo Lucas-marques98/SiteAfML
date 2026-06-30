@@ -1,5 +1,9 @@
 {
   "name": "afiml-store",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "dev": "vite client --port 3000",
     "build": "vite build client",
@@ -19,5 +23,11 @@
     "tailwindcss": "^4.3.2",
     "typescript": "^5.5.3",
     "vite": "^5.4.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "@tailwindcss/oxide"
+    ]
   }
 }

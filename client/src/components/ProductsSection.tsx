@@ -92,24 +92,24 @@ export default function ProductsSection({ products, loading }: ProductsSectionPr
   };
 
   return (
-    <section id="produtos" className="py-16 bg-gray-50 border-t border-gray-100">
+    <section id="produtos" className="py-16 bg-slate-50 border-t border-slate-100">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         
         {/* Section Title */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
           <div>
-            <h2 className="text-3xl font-extrabold text-gray-900 tracking-tight">Nossa Coleção</h2>
-            <p className="text-sm text-gray-500 font-medium mt-1">Selecione e filtre as melhores fragrâncias importadas do mercado.</p>
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">Coleção Exclusiva</h2>
+            <p className="text-sm text-slate-500 font-medium mt-1">Navegue pelas fragrâncias mais aclamadas da perfumaria internacional, selecionadas rigorosamente.</p>
           </div>
           
           {/* Sorting Dropdown */}
           <div className="flex items-center gap-2">
-            <SlidersHorizontal size={16} className="text-gray-400" />
-            <span className="text-xs font-bold text-gray-400 uppercase tracking-wider">Ordenar por:</span>
+            <SlidersHorizontal size={16} className="text-slate-400" />
+            <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Ordenar por:</span>
             <select
               value={activeSort}
               onChange={(e) => setActiveSort(e.target.value as SortType)}
-              className="rounded-xl border border-gray-200 bg-white px-3 py-2 text-sm font-semibold text-gray-700 shadow-xs focus:border-violet-300 focus:outline-none"
+              className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-700 shadow-xs focus:border-violet-300 focus:outline-none"
             >
               <option value="destaque">Destaque</option>
               <option value="menor_preco">Menor Preço</option>
@@ -131,8 +131,8 @@ export default function ProductsSection({ products, loading }: ProductsSectionPr
                 onClick={() => setActiveFilter(f.value)}
                 className={`rounded-xl px-4 py-2 text-xs font-bold transition-all ${
                   activeFilter === f.value
-                    ? 'bg-violet-600 text-white shadow-md shadow-violet-200'
-                    : 'bg-white text-gray-600 border border-gray-100 hover:bg-gray-50'
+                    ? 'bg-violet-600 text-white shadow-md shadow-violet-200/50'
+                    : 'bg-white text-slate-600 border border-slate-100 hover:bg-slate-50'
                 }`}
               >
                 {f.label}
@@ -156,19 +156,19 @@ export default function ProductsSection({ products, loading }: ProductsSectionPr
           </div>
         ) : (
           /* Empty state */
-          <div className="glass-card flex flex-col items-center justify-center p-12 text-center rounded-3xl max-w-lg mx-auto shadow-sm border border-gray-100">
+          <div className="glass-card flex flex-col items-center justify-center p-12 text-center rounded-3xl max-w-lg mx-auto shadow-md border border-violet-100/40">
             <div className="h-16 w-16 bg-violet-50 rounded-2xl flex items-center justify-center text-violet-600 mb-6 animate-pulse">
               <HelpCircle size={32} />
             </div>
-            <h3 className="text-xl font-extrabold text-gray-900">😅 Nenhum produto na loja ainda</h3>
-            <p className="text-sm text-gray-500 font-medium mt-2 max-w-sm">
-              Adicione produtos usando a extensão AfiML para começar a preencher sua vitrine de afiliados.
+            <h3 className="text-xl font-extrabold text-slate-900">Vitrine em Preparação</h3>
+            <p className="text-sm text-slate-500 font-medium mt-2 max-w-sm leading-relaxed">
+              Esta coleção de curadoria está pronta! Acesse o painel administrativo para integrar seus links de afiliados e importar produtos.
             </p>
             <button
               onClick={handleGoToAdmin}
-              className="btn-gradient inline-flex items-center gap-1.5 rounded-xl px-5 py-3 text-sm font-bold text-white shadow-md shadow-violet-100 mt-6 cursor-pointer"
+              className="btn-gradient inline-flex items-center gap-1.5 rounded-xl px-6 py-3.5 text-sm font-bold text-white shadow-lg mt-6 cursor-pointer"
             >
-              Ir para o Admin
+              Ir para o Painel Admin
               <ArrowRight size={14} />
             </button>
           </div>

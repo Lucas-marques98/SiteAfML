@@ -1,49 +1,54 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #3483fa;
+  --color-primary: #7048e8;
   --color-primary-foreground: #ffffff;
-  --color-primary-dark: #2968c8;
-  --color-brand-start: #3483fa;
-  --color-brand-end: #1d5cb8;
+  --color-primary-dark: #5f3dc4;
+  --color-brand-start: #7048e8;
+  --color-brand-end: #3b2282;
   
-  --font-sans: 'Inter', sans-serif;
+  --font-sans: 'Outfit', sans-serif;
 
-  /* Redefine violet to match Mercado Livre primary blue palette */
-  --color-violet-50: #f5f9ff;
-  --color-violet-100: #e0edff;
-  --color-violet-200: #c0dbff;
-  --color-violet-300: #90c2ff;
-  --color-violet-400: #5ea1ff;
-  --color-violet-500: #3483fa;
-  --color-violet-600: #2968c8;
-  --color-violet-700: #1d4b90;
-  --color-violet-800: #133260;
-  --color-violet-900: #0d2240;
-  --color-violet-950: #061020;
+  /* Premium Violet Theme (Royal Violet / Indigo) */
+  --color-violet-50: #faf9ff;
+  --color-violet-100: #f0edf6;
+  --color-violet-200: #e2daf0;
+  --color-violet-300: #c8b7e6;
+  --color-violet-400: #a58adc;
+  --color-violet-500: #845ef7;
+  --color-violet-600: #7048e8;
+  --color-violet-700: #5f3dc4;
+  --color-violet-800: #5134a6;
+  --color-violet-900: #3b2282;
+  --color-violet-950: #1c0d45;
 
-  /* Redefine purple to neutral gold/yellow highlight palette */
-  --color-purple-50: #fffbeb;
-  --color-purple-100: #fef3c7;
-  --color-purple-200: #fde68a;
-  --color-purple-300: #fcd34d;
-  --color-purple-400: #fbbf24;
-  --color-purple-500: #f59e0b;
-  --color-purple-600: #d97706;
-  --color-purple-700: #b45309;
-  --color-purple-800: #92400e;
-  --color-purple-900: #78350f;
-  --color-purple-950: #451a03;
+  /* Premium Purple Theme (Luxury Antique Gold / Bronze) */
+  --color-purple-50: #fcfaf2;
+  --color-purple-100: #f7f1db;
+  --color-purple-200: #eee0b3;
+  --color-purple-300: #e2cb83;
+  --color-purple-400: #d4b24c;
+  --color-purple-500: #c59b27;
+  --color-purple-600: #a7801a;
+  --color-purple-700: #856410;
+  --color-purple-800: #634907;
+  --color-purple-900: #473302;
+  --color-purple-950: #2a1d00;
 }
 
 :root {
-  --primary: #3483fa;
+  --primary: #7048e8;
   --primary-foreground: #ffffff;
 }
 
 * {
   scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #fafafa;
 }
 
 /* Custom styles for premium look & feel */
@@ -55,30 +60,37 @@
 .btn-gradient:hover {
   filter: brightness(1.1);
   transform: translateY(-2px);
-  box-shadow: 0 10px 20px -10px rgba(52, 131, 250, 0.5);
+  box-shadow: 0 12px 24px -10px rgba(112, 72, 232, 0.5);
 }
 
 .glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(226, 218, 240, 0.4);
+}
+
+.glass-navbar {
   background: rgba(255, 255, 255, 0.8);
   backdrop-filter: blur(12px);
-  border: 1px solid rgba(229, 231, 235, 0.5);
+  border-bottom: 1px solid rgba(226, 218, 240, 0.4);
 }
 
 /* Scrollbar customization */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f3f4f6;
+  background: #f8f9fa;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #d1d5db;
+  background: #e2daf0;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #9ca3af;
+  background: #c8b7e6;
 }
+
